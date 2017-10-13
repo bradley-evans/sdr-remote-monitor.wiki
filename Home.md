@@ -4,13 +4,13 @@
 
 ## Project Participants ##
 
-Bradley Evans
-Alan Viet Nguyen
-Christian Ardito
+Bradley Evans<br>
+Alan Viet Nguyen<br>
+Christian Ardito<br>
 
-Advised by:
-(professor name)
-(TA name)
+Advised by:<br>
+(professor name)<br>
+(TA name)<br>
 
 Prepared to fulfill the Senior Design requirement (EE-175AB) for the Bachelors of Science, Electrical Engineering degree at the University of California, Riverside.
 
