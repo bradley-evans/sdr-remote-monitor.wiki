@@ -20,7 +20,7 @@ Prepared to fulfill the Senior Design requirement (EE-175AB) for the Bachelors o
 
 ### Project Initial Assignment Prompt ###
 The starting point for this project is based upon the following prompt provided by the EE-175AB instructors.
-![](https://imgur.com/a/q3bbY)
+![(image of prompt)](https://i.imgur.com/Fu6ORxo.png))
 
 ### Initial Methods ###
 
