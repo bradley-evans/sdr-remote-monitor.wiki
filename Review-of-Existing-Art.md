@@ -1,1 +1,3 @@
 [RTL-SDR Driveby System](https://www.rtl-sdr.com/measuring-power-line-noise-neighbourhood-rtl-sdr-driveby-system/): A system that scans for powerline-related noise, based on an inexpensive (~$20) software defined radio.
+
+[Command-line tools that control SDRs](https://medium.com/@rxseger/rx-tools-command-line-sdr-tools-for-rtl-sdr-bladerf-hackrf-and-more-rx-fm-rx-sdr-rx-power-2e74f59a9e79): A series of command line tools that work with <a href="#" data-toggle="tooltip" title="Free and Open Source Software">FOSS</a> software defined radios, such as the HackRF One and RTL-SDR devices.
