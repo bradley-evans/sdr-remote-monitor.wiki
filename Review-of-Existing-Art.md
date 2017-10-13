@@ -1,0 +1,1 @@
+[RTL-SDR Driveby System](https://www.rtl-sdr.com/measuring-power-line-noise-neighbourhood-rtl-sdr-driveby-system/): A system that scans for powerline-related noise, based on an inexpensive (~$20) software defined radio.
