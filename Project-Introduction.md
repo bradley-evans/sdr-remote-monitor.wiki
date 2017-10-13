@@ -1,7 +1,5 @@
 [![forthebadge](http://forthebadge.com/images/badges/made-with-crayons.svg)](http://forthebadge.com)
 
-# Project Introduction #
-
 This project repository describes a software defined radio-based platform for monitoring signals that occur between 30 MHz and 512 MHz. The customer for this product is the Office of Naval Research. The device is meant to be field-deployable in a shed or other semi-permanent, powered structure, where it will collect signals that may occur on the band of interest. These signals may be examined for their impact on operations, insofar as these "rogue signals" might interfere with communications or other systems.
 
 ## Project Participants ##
