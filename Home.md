@@ -1,0 +1,15 @@
+# Current Project Status #
+## Initial Feasibility Study ##
+We are assessing problems, pitfalls, prior art, and feasibility based on existing equipment available to us.
+
+# Table of Contents #
+## Initial Feasibility Study ##
+
+[[Project Introduction]]: Our week one examination of project requirements and goals.
+
+
+[[Review of Existing Art]]: Other projects that achieve similar specifications to our own. These may be referenced or otherwise inform our final design.
+
+## Working Documents ##
+
+[[Project Journal]]: A stream-of-consciousness log as our team works through this design project.
