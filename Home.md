@@ -34,5 +34,8 @@ TODO: goals
 
 TODO: fill out with ui/ux, algorithmic problems to scan such a wide band so quickly, possible issues deploying labview as an embedded language, we need to obtain an antenna, storage issues, missed events during scanning
 
+### Minimum Viable Product (MVP) Specifications ###
+
+TODO: describe the minimum feature set and capabilities required to meet the customer's specific requirements.
 
 
