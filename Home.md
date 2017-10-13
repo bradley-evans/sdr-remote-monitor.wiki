@@ -5,7 +5,7 @@ We are assessing problems, pitfalls, prior art, and feasibility based on existin
 # Table of Contents #
 ## Initial Feasibility Study ##
 
-[[Project Introduction]]: *Project deliverable.* Our week one examination of project requirements and goals.
+[[Project Introduction]]: **Project deliverable.** Our week one examination of project requirements and goals.
 
 
 [[Review of Existing Art]]: Other projects that achieve similar specifications to our own. These may be referenced or otherwise inform our final design.
