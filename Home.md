@@ -6,9 +6,9 @@ This project repository describes a software defined radio-based platform for mo
 
 ## Project Participants ##
 
+Christian Ardito<br>
 Bradley Evans<br>
 Alan Viet Nguyen<br>
-Christian Ardito<br>
 
 Advised by:<br>
 (professor name)<br>
