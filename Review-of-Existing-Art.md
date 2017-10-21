@@ -21,3 +21,5 @@ The following are projects believed to achieve similar or relevant functionality
 [RF Recording and Playback with USRP](https://forums.ni.com/t5/Software-Defined-Radio/RF-Record-and-Playback-with-USRP-and-LabVIEW-Communications/ta-p/3492287)
 
 [USRP / LabVIEW project specifically related to RF interference analysis](http://ieeexplore.ieee.org/document/7423453/)
+
+[Spectrum Monitoring with LabVIEW](http://www.ni.com/white-paper/13882/en/)
