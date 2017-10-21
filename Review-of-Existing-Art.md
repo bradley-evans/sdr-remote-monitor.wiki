@@ -15,3 +15,9 @@ The following are projects believed to achieve similar or relevant functionality
 ## Relevant Literature ##
 
 [Wikipedia article on radio-frequency sweeping](https://en.wikipedia.org/wiki/Radio-frequency_sweep), which is the functionality we are attempting to deliver.
+
+### USRP and LabView specific projects to review ###
+
+[RF Recording and Playback with USRP](https://forums.ni.com/t5/Software-Defined-Radio/RF-Record-and-Playback-with-USRP-and-LabVIEW-Communications/ta-p/3492287)
+
+[USRP / LabVIEW project specifically related to RF interference analysis](http://ieeexplore.ieee.org/document/7423453/)
