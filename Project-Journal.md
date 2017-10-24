@@ -1,3 +1,12 @@
+## October 20th, 2017 ##
+We worked on the Gantt chart for our project (see Google Drive), where we outlined a broad schedule of tasks to work on in the coming weeks in order to complete the project on time. We began subdividing tasks to individual team members. Alan will create test condition for our project to ensure quality; Bradley will have a large hand in the algorithms; and Christian will assist with LabVIEW analysis and implementation. 
+
+We discussed some algorithms for basic signal power monitoring and what can be done for possible signal analysis. Our basic goal for this project will be to simply record all signals that exist in a preset frequency band and possess a power level above a preset threshold. This basic implementation will present its monitored events to a technician or engineer who can then sift through the data and find signals that are of interest to him/her. If we are confident we can do basic monitoring well, we will begin creating signal processing algorithms to try and ignore (or compress how we store) "expected signals" that are ever present and pose little interest. 
+
+How we save and present the recorded data will better be understood after we get more familiar with LabVIEW. 
+
+Bradley chose an antenna that is compatible with USRP-2920.
+
 ## October 13th, 2017 ##
 
 This log was opened. Initial project outline completed as deliverable [[Project Introduction]] for submission today. A [[Review of Existing Art]] page was opened to begin documenting that information.
