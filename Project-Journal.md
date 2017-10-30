@@ -1,3 +1,10 @@
+## October 27th, 2017 ##
+This week we did a presentation on our project. We discussed the project definition, the system block diagram, a high level state machine, and project member responsibilities. Bradley will work on the collection and initialization algorithms, as well as the receiver management. Christian will work on the sorting and analyses algorithms, as well as recording capabilities. Together, Bradley and Christian will work on LabVIEW implementation and the UI. 
+
+We received news from Alan that he will no longer be able to work on the project with us; therefore, a new timeline for the project may need to be considered. 
+
+As far as hardware goes, Bradley received the antenna for the project earlier in the week.
+
 ## October 20th, 2017 ##
 We worked on the Gantt chart for our project (see Google Drive), where we outlined a broad schedule of tasks to work on in the coming weeks in order to complete the project on time. We began subdividing tasks to individual team members. Alan will create test condition for our project to ensure quality; Bradley will have a large hand in the algorithms; and Christian will assist with LabVIEW analysis and implementation. 
 
