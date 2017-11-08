@@ -1,3 +1,12 @@
+## November, 3 2017 ##
+Bradley and Christian discussed the intricacies of RF demodulating using a sinusoidal carrier. Essentially, in order to view signals existing in the range of frequencies [f1-B,f1+B], you have to set your carrier frequency at the receiver to f1. The IQ rate (sampling frequency) needs to be at least twice the bandwidth of the signal trying to be sampled, according to the the Nyquist-Shannon sampling theorem. Thus IQ should be set to a value greater than or equal to 2B.
+
+Our instructors, Mahdi and Kimia, instructed the class for an hour. Mahdi did a presentation describing basic LabVIEW functionality. Kimia showed how to do link budget analysis accounting for free space path loss. She also went over time difference of arrival methods using distance equations for multiple receivers that account for noise and time mismanagement. Her analysis used the Gauss–Newton algorithm.
+
+Christian went through LabVIEW examples on file input/output using .tdms files. He created a VI that can organize multiple input waveforms into different groups and channels within a .tdms file. 
+
+Bradley experimented with spectrum analysis. He implemented a receiver and observed the effects of using different signal processing blocks such as the power spectrum and FFT blocks.
+
 ## October 27th, 2017 ##
 This week we did a presentation on our project. We discussed the project definition, the system block diagram, a high level state machine, and project member responsibilities. Bradley will work on the collection and initialization algorithms, as well as the receiver management. Christian will work on the sorting and analyses algorithms, as well as recording capabilities. Together, Bradley and Christian will work on LabVIEW implementation and the UI. 
 
