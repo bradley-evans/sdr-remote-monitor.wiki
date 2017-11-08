@@ -13,3 +13,6 @@ We are assessing problems, pitfalls, prior art, and feasibility based on existin
 ## Working Documents ##
 
 [[Project Journal]]: A stream-of-consciousness log as our team works through this design project.
+
+## Google Drive ##
+[Senior Design Drive](https://drive.google.com/drive/u/0/folders/1TPT8x9jjC7vmewhtgu-8jc8gTpkwCqHs)
