@@ -1,4 +1,21 @@
-## November, 3 2017 ##
+## December 1, 2017 ##
+Substantial progress was made during this week. Bradley and Christian worked on a spectrum monitor from the ground up that uses LO offsetting to sweep the spectrum. It is optimized to reduce the amount of time re-tuning the local oscillator when changing the carrier frequency across the spectrum. Using the following equation.
+Carrier frequency = LO frequency - DSP frequency 
+DSP frequency_max for the any USRP device must be less than half the hardware bandwidth. For the USRP 2920, that would be 12.5MHz. Refer to [this reference](http://zone.ni.com/reference/en-XX/help/373380G-01/usrppropref/pniusrp_lofrequency/) from NI. 
+
+Additionally, Bradley worked hard to convert an aforementioned wide-band spectrum monitor from LabVIEW 2016 into LabVIEW Communications 2.0 (to be cont)
+
+## November 17-24, 2017 ##
+Bradley and Christian continued to work on the spectrum sweeping portion of the project. Our goal for the week after Thanksgiving is to sweep the spectrum while showing the power spectrum on a live graph. Our group reviewed a wide-band spectrum monitor implementation created in LabVIEW 2016 that did this task. Christian tried to do lab experiments with the SDR but couldn't get the device to pick up any signals with the antenna. Bradley operated the USRP and his HackRF One simultaneously and compared the output frequencies to test SDR functionality. His conclusion is that both SDRs produce comparable power spectrums. 
+
+## November 10, 2017 ##
+Veteran's day was observed and there was no lab section. In the meantime our group continued to study the inner workings of the USRP 2920 device and the custom LabVIEW GVIs for interfacing with it. We became familiar with how to continuously scan the spectrum via writing to the USRP property node and updating carrier frequency.
+
+Christian went over how the fft can cause signals to 'leak' onto neighboring frequency bins when the received and sampled signal doesn't contain an integral number of cycles, which will most definitely be the case when scanning across the spectrum. Spectral leakage creates a necessity for the use of window filters. See [this](http://www.ni.com/white-paper/4278/en/) white paper from NI.
+
+A core VI that is used in our project calculates the power spectrum after a window filter is applied to reduce frequencies that appear in multiple fft bins. 
+
+## November 3, 2017 ##
 Bradley and Christian discussed the intricacies of RF demodulating using a sinusoidal carrier. Essentially, in order to view signals existing in the range of frequencies [f1-B,f1+B], you have to set your carrier frequency at the receiver to f1. The IQ rate (sampling frequency) needs to be at least twice the bandwidth of the signal trying to be sampled, according to the the Nyquist-Shannon sampling theorem. Thus IQ should be set to a value greater than or equal to 2B.
 
 Our instructors, Mahdi and Kimia, instructed the class for an hour. Mahdi did a presentation describing basic LabVIEW functionality. Kimia showed how to do link budget analysis accounting for free space path loss. She also went over time difference of arrival methods using distance equations for multiple receivers that account for noise and time mismanagement. Her analysis used the Gauss–Newton algorithm.
@@ -7,14 +24,14 @@ Christian went through LabVIEW examples on file input/output using .tdms files. 
 
 Bradley experimented with spectrum analysis. He implemented a receiver and observed the effects of using different signal processing blocks such as the power spectrum and FFT blocks.
 
-## October 27th, 2017 ##
+## October 27, 2017 ##
 This week we did a presentation on our project. We discussed the project definition, the system block diagram, a high level state machine, and project member responsibilities. Bradley will work on the collection and initialization algorithms, as well as the receiver management. Christian will work on the sorting and analyses algorithms, as well as recording capabilities. Together, Bradley and Christian will work on LabVIEW implementation and the UI. 
 
 We received news from Alan that he will no longer be able to work on the project with us; therefore, a new timeline for the project may need to be considered. 
 
 As far as hardware goes, Bradley received the antenna for the project earlier in the week.
 
-## October 20th, 2017 ##
+## October 20, 2017 ##
 We worked on the Gantt chart for our project (see Google Drive), where we outlined a broad schedule of tasks to work on in the coming weeks in order to complete the project on time. We began subdividing tasks to individual team members. Alan will create test condition for our project to ensure quality; Bradley will have a large hand in the algorithms; and Christian will assist with LabVIEW analysis and implementation. 
 
 We discussed some algorithms for basic signal power monitoring and what can be done for possible signal analysis. Our basic goal for this project will be to simply record all signals that exist in a preset frequency band and possess a power level above a preset threshold. This basic implementation will present its monitored events to a technician or engineer who can then sift through the data and find signals that are of interest to him/her. If we are confident we can do basic monitoring well, we will begin creating signal processing algorithms to try and ignore (or compress how we store) "expected signals" that are ever present and pose little interest. 
@@ -23,7 +40,7 @@ How we save and present the recorded data will better be understood after we get
 
 Bradley chose an antenna that is compatible with USRP-2920.
 
-## October 13th, 2017 ##
+## October 13, 2017 ##
 
 This log was opened. Initial project outline completed as deliverable [[Project Introduction]] for submission today. A [[Review of Existing Art]] page was opened to begin documenting that information.
 
