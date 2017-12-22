@@ -1,9 +1,15 @@
+## December 15, 2017 ##
+Finals week. Project break.
+
+## December 8, 2017 ##
+Week 10 of the quarter. Bradley continued to try to debug an error condition in our spectrum monitor. Christian created a test LabVIEW project to test how spectrum leakage occurs and how that will affect power level threshold detection. A baby spectrogram was created using LabVIEW's intensity graph by feeding in three noisy signals with one signal looping its frequency over the band. Professor Liang recommends for us to only use 8 bits per sample to increase our max IQ rate (this leads to an increase in baseband bandwidth per Rx fetch).
+
 ## December 1, 2017 ##
 Substantial progress was made during this week. Bradley and Christian worked on a spectrum monitor from the ground up that uses LO offsetting to sweep the spectrum. It is optimized to reduce the amount of time re-tuning the local oscillator when changing the carrier frequency across the spectrum. Using the following equation.
 Carrier frequency = LO frequency - DSP frequency 
 DSP frequency_max for the any USRP device must be less than half the hardware bandwidth. For the USRP 2920, that would be 12.5MHz. Refer to [this reference](http://zone.ni.com/reference/en-XX/help/373380G-01/usrppropref/pniusrp_lofrequency/) from NI. 
 
-Additionally, Bradley worked hard to convert an aforementioned wide-band spectrum monitor from LabVIEW 2016 into LabVIEW Communications 2.0 (to be cont)
+Additionally, Bradley worked hard to convert an aforementioned wide-band spectrum monitor from LabVIEW 2016 into LabVIEW Communications 2.0.
 
 ## November 17-24, 2017 ##
 Bradley and Christian continued to work on the spectrum sweeping portion of the project. Our goal for the week after Thanksgiving is to sweep the spectrum while showing the power spectrum on a live graph. Our group reviewed a wide-band spectrum monitor implementation created in LabVIEW 2016 that did this task. Christian tried to do lab experiments with the SDR but couldn't get the device to pick up any signals with the antenna. Bradley operated the USRP and his HackRF One simultaneously and compared the output frequencies to test SDR functionality. His conclusion is that both SDRs produce comparable power spectrums. 
