@@ -23,3 +23,5 @@ The following are projects believed to achieve similar or relevant functionality
 [USRP / LabVIEW project specifically related to RF interference analysis](http://ieeexplore.ieee.org/document/7423453/)
 
 [Spectrum Monitoring with LabVIEW](http://www.ni.com/white-paper/13882/en/)
+
+[Waterfall Plotting of RF Spectra](https://forums.ni.com/t5/Software-Defined-Radio/Waterfall-Plot-Spectrogram-Example/ta-p/3539196)
