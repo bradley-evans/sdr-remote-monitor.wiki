@@ -1,3 +1,9 @@
+## January 5, 2018 ##
+Bradley encountered licensing issues with LabVIEW Communications. When it came back on he added a waterfall plot capability to the spectrum monitor. Christian pushed the aggregate spectrum and plot spectrum block out of the averaging loop.
+
+## December 29, 2017 ##
+Christmas week. Break time.
+
 ## December 22, 2017 ##
 Christian added a basic power level threshold detector that simply returns the frequencies that have a signal above a given power level. He also worked on a revision to the spectrum monitor by rearranging USRP nodes, adding LO offsetting, and fixing other bugs. Research was done on changing the data bus to use 8 bits per sample. This would require us to set a max expected value for a given signal in order to utilize the 8 most significant bits. I'm not sure what a realistic number would be for our spectrum monitor. 
 
