@@ -1,5 +1,8 @@
+## January 12, 2018 ##
+Week 1 of the Winter quarter. Christian and Bradley discussed the format in which to record the signals that exceed the power level threshold. Some ideas included recording the whole spectrum whenever two complete spectras have peaks above the threshold at different instances. Christian added the ability to change the way the carrier array is formed, via the IQ func option. He solved issues relating to how f0 was calculated, and changed the way the start index of sub-bands is calculated. Additionally, the power level detector underwent some modifications to reduce the amount of ripples detected along with detecting better maxes above the threshold. 
+
 ## January 5, 2018 ##
-Bradley encountered licensing issues with LabVIEW Communications. When it came back on he added a waterfall plot capability to the spectrum monitor. Christian pushed the aggregate spectrum and plot spectrum block out of the averaging loop.
+Bradley encountered licensing issues with LabVIEW Communications. When it came back on he created gvis that allow for displaying a waterfall plot to the spectrum monitor. Notably, Christian pushed the aggregate spectrum and plot spectrum block out of the averaging loop to speed up run time.
 
 ## December 29, 2017 ##
 Christmas week. Break time.
