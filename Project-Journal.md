@@ -1,3 +1,15 @@
+## January 26, 2018 ##
+Christian and Bradley spearheaded the recording task. Christian worked on recording small samples of peaks. Bradley worked on creating a save block that will record the whole spectrum onto a .tdms file, as well as a block that interprets the recorded data. 
+
+In order to record small, consecutive samples of peaks in regions of interest without restructuring the whole program, Christian worked on modifying the gvi that calculates the running average power spectrum to also just return the power spectrum of a sample without averaging. This was done because we want to record samples of peaks above the threshold while we do averaging in the spectrum that holds these peaks.
+ 
+A queue of frequencies (no frequencies within 100kHz of each other) corresponding to regions of interest will be formed every time the carrier frequency list is exhausted and restarted. This queue will be used for recording the next time the monitor starts fetching data from a band containing one or more frequencies in the queue. The queue will be the data structure that is used at first, but the queue may be switched for an array if LabVIEW queuing deems tricky.
+
+Of other note, a better solution for finding peaks above threshold was created that should identify the highest power peak in each grouping instead of just the highest out of n samples after the signal crossed the threshold. The front panel was cleaned up to now show default values in user entered fields.
+
+## January 19, 2018 ##
+Bradley worked on condensing the amount of data that is saved in the waterfall plot to save on run-time memory. The waterfall plot was the deadline for the week. 
+
 ## January 12, 2018 ##
 Week 1 of the Winter quarter. Christian and Bradley discussed the format in which to record the signals that exceed the power level threshold. Some ideas included recording the whole spectrum whenever two complete spectras have peaks above the threshold at different instances. Christian added the ability to change the way the carrier array is formed, via the IQ func option. He solved issues relating to how f0 was calculated, and changed the way the start index of sub-bands is calculated. Additionally, the power level detector underwent some modifications to reduce the amount of ripples detected along with detecting better maxes above the threshold. 
 
