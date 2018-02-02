@@ -1,3 +1,6 @@
+## February 2, 2018 ##
+Signals that peak above a threshold are now ready to be saved, meaning that they are now grouped into small arrays with a start frequency and df. The signals are grouped in bunches of 200 kHz. Christian did this using LabVIEW queues at first; however, the queue was timing out too often so he switched the data structure to arrays. The local oscillator was arranged so that its voltage should no longer 'leak' into the spectrum. It was determined that the IQ sampling rate should always be set above 1 MHz to ensure that the we can capture +-100 kHZ around a detected peak given IQ frac = 0.8. Bradley worked with these recorded signals to create a save file that was able to interpret them.
+
 ## January 26, 2018 ##
 Christian and Bradley spearheaded the recording task. Christian worked on recording small samples of peaks. Bradley worked on creating a save block that will record the whole spectrum onto a .tdms file, as well as a block that interprets the recorded data. 
 
