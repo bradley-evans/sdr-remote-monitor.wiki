@@ -1,3 +1,19 @@
+## March 2, 2018 ##
+Week 8, winter quarter. Our final presentation and demo was due. Christian worked on modifying the way saving was done so that the start frequencies of each peak signal could be saved along with timestamps and other variables that would be useful/needed for playing back the recorded signals. The implementation is messy; however, it allows playback to appear in a more informative way. The spectrum places the recorded signals into a large spectrum similar to how it is done during monitoring. Bradley added the option to pause playback. 
+
+Cosmetic changes were made so that all front panel controls and indicators exist in tabs. Also the 'array fill' vi that would only allow for recording signals that were spaces 100 kHz from each other no requires the distance to be 150 kHz. Now that we have a peak signal bandwidth of 1 MHz, we may record the same signals multiple times. This can be changed to allow for no overlap between recordings, but the way we see it, the more peaks we record the better. We just didn't want to trigger saving for peaks that just ripple along the threshold. 
+
+I wonder if we made a mistake in saving the power signals. Perhaps it would have been wiser to save the raw IQ data and allow the save file to compute the fft power spectrum, that way whoever is using the data could have access to the raw IQ files as they were fetched by the USRP. Regardless, it would only take a couple of minutes to change that behavior. 
+
+## February 23, 2018 ##
+Together, we fixed bugs in saving that caused wrong indices to be recorded. We also fixed a bug in reading/playback that wasn't correctly offsetting to the next batch of data. Also it was deemed that a bandwidth of +-100 kHz around a peak was not wide enough. +-500 kHz around a peak is now the norm, meaning that recorded signals are now bunches of 1 MHz. 
+
+## February 16, 2018 ##
+Bradley created a basic reading/playback VI. The playback reads the signals into a graph that appends signals onto each other.
+
+## February 9, 2018 ##
+Nothing much happened. Bradley continued on/finished a VI that could do some preliminary saving with the .tdms file format using waveform data.
+
 ## February 2, 2018 ##
 Signals that peak above a threshold are now ready to be saved, meaning that they are now grouped into small arrays with a start frequency and df. The signals are grouped in bunches of 200 kHz. Christian did this using LabVIEW queues at first; however, the queue was timing out too often so he switched the data structure to arrays. The local oscillator was arranged so that its voltage should no longer 'leak' into the spectrum. It was determined that the IQ sampling rate should always be set above 1 MHz to ensure that the we can capture +-100 kHZ around a detected peak given IQ frac = 0.8. Bradley worked with these recorded signals to create a save file that was able to interpret them.
 
